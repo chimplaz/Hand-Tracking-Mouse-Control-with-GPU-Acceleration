@@ -1,4 +1,4 @@
-
+!
 Hand Tracking Mouse Control with GPU Acceleration
 This project leverages computer vision and GPU-accelerated processing to create a hand-tracking-based mouse control system. The system uses OpenCV, Mediapipe, and CuPy to detect hand landmarks in real time and translates hand movements into mouse cursor actions. The goal is to control the mouse pointer and perform actions like clicking and scrolling using hand gestures.
 SYSTEM REQUIREMENTS
